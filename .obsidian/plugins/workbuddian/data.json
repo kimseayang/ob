@@ -79,10 +79,23 @@
           "role": "assistant",
           "content": "（无响应，请重试）",
           "timestamp": 1793345672668
+        },
+        {
+          "id": "62440ab3-825e-401a-8b33-74118f430fe7",
+          "role": "user",
+          "content": "分析这张照片的情绪",
+          "timestamp": 1796628831369
+        },
+        {
+          "id": "ff191b02-d508-4506-9384-bfe1f80488a0",
+          "role": "assistant",
+          "content": "找不到 codebuddy CLI。请确认已安装 WorkBuddy 桌面版，或在插件设置中指定 codebuddy 路径。",
+          "timestamp": 1796628831384,
+          "isError": true
         }
       ],
       "createdAt": 1788931462293,
-      "updatedAt": 1793345685378,
+      "updatedAt": 1796628831425,
       "lastUsage": {
         "inputTokens": 169402
       }
