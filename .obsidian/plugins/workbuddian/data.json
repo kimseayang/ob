@@ -92,19 +92,31 @@
           "content": "找不到 codebuddy CLI。请确认已安装 WorkBuddy 桌面版，或在插件设置中指定 codebuddy 路径。",
           "timestamp": 1796628831384,
           "isError": true
+        },
+        {
+          "id": "f39e8547-8dc7-4eeb-8917-6dac5133c34a",
+          "role": "user",
+          "content": "好了",
+          "timestamp": 1796630983170
+        },
+        {
+          "id": "717c830c-6045-4f9e-93d1-8635fabefb04",
+          "role": "assistant",
+          "content": "（无响应，请重试）",
+          "timestamp": 1796630983202
         }
       ],
       "createdAt": 1788931462293,
-      "updatedAt": 1796628831425,
+      "updatedAt": 1796630990484,
       "lastUsage": {
         "inputTokens": 169402
       }
     }
   ],
   "settings": {
-    "codebuddyPath": "D:\\以前的文件\\WorkBuddy\\resources\\app.asar.unpacked\\cli\\bin\\codebuddy",
+    "codebuddyPath": "D:\\以前的文件\\WorkBuddy\\versions\\5.12.3\\resources\\app.asar.unpacked\\cli\\bin\\codebuddy",
     "cliTimeoutMinutes": 5,
-    "nodePath": "C:\\Users\\gaoji\\.workbuddy\\binaries\\node\\versions\\22.22.2-6\\node.exe",
+    "nodePath": "C:\\Users\\gaoji\\.workbuddy\\binaries\\node\\versions\\22.23.4-6\\node.exe",
     "injectVaultContext": true,
     "injectCurrentNoteLink": true,
     "model": "auto",
