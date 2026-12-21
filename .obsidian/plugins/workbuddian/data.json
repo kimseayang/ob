@@ -128,10 +128,23 @@
           "role": "assistant",
           "content": "（无响应，请重试）",
           "timestamp": 1796631870350
+        },
+        {
+          "id": "8e706b15-e803-4545-9caa-b08bfceb1ed5",
+          "role": "user",
+          "content": "你好",
+          "timestamp": 1797842304342
+        },
+        {
+          "id": "f13e4904-a83e-4aaa-badd-c65e7112a1f8",
+          "role": "assistant",
+          "content": "找不到 codebuddy CLI。请确认已安装 WorkBuddy 桌面版，或在插件设置中指定 codebuddy 路径。",
+          "timestamp": 1797842304349,
+          "isError": true
         }
       ],
       "createdAt": 1788931462293,
-      "updatedAt": 1796631876419,
+      "updatedAt": 1797842304362,
       "lastUsage": {
         "inputTokens": 169402
       }
