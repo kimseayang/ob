@@ -166,10 +166,22 @@
           "role": "assistant",
           "content": "（无响应，请重试）",
           "timestamp": 1797932107541
+        },
+        {
+          "id": "0f10fa22-00fb-42ce-8032-a772c55f0275",
+          "role": "user",
+          "content": "你好",
+          "timestamp": 1797932137900
+        },
+        {
+          "id": "22cd88cd-4acf-4eea-8458-6d211dd0ae1f",
+          "role": "assistant",
+          "content": "（无响应，请重试）",
+          "timestamp": 1797932137908
         }
       ],
       "createdAt": 1788931462293,
-      "updatedAt": 1797932117198,
+      "updatedAt": 1797932147940,
       "lastUsage": {
         "inputTokens": 169402
       }
